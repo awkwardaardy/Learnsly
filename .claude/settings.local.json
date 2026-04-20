@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-expo-app@latest *)",
+      "Bash(npx expo *)",
+      "Bash(npx tsc *)",
+      "Bash(./node_modules/.bin/tsc *)",
+      "Bash(npx kill-port *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(gh auth *)",
+      "Bash(gh *)",
+      "Bash(npm install *)",
+      "Bash(./node_modules/.bin/eslint --version)",
+      "Bash(./node_modules/.bin/prettier --version)",
+      "Bash(npm run *)",
+      "Bash(node *)",
+      "Bash(xargs -I{} node -e \"const p=require\\('{}'\\); console.log\\(p.version, require\\('path'\\).dirname\\('{}'\\)\\)\")",
+      "Bash(awk NR==1{print \"LINE1: \" length\\($0\\) \" chars\"} NR==2{print \"LINE2: \" substr\\($0,1,200\\)} *)",
+      "Bash(awk 'NR==2' node_modules/react-native-reanimated/plugin/index.js)",
+      "Bash(npm info *)"
+    ]
+  }
+}
